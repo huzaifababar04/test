@@ -1,0 +1,44 @@
+/* src/index.css */
+@import "tailwindcss";
+
+@theme {
+  /* Custom Gold Colors */
+  --color-gold-50: #fff9e6;
+  --color-gold-100: #ffefcc;
+  --color-gold-200: #ffdf99;
+  --color-gold-300: #ffcf66;
+  --color-gold-400: #ffbf33;
+  --color-gold-500: #E8B317;
+  --color-gold-600: #d4a017;
+  --color-gold-700: #c09017;
+  --color-gold-800: #a87d14;
+  --color-gold-900: #8c6a10;
+  
+  /* Custom Animations */
+  --animate-pulse-custom: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  
+  /* Extend default theme */
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white;
+  }
+}
+
+@layer utilities {
+  .animate-pulse-custom {
+    animation: var(--animate-pulse-custom);
+  }
+}
